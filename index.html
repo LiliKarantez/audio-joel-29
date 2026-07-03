@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joël, 62 ans — Les Audios des Cœurs à Prendre</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bai+Jamjuree:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#f5f0e8; font-family:'Bai Jamjuree',sans-serif; color:#0f2035; }
+
+  .header { background:#0f2035; padding:0 24px; }
+  .header-inner { max-width:700px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; height:56px; }
+  .logo { font-family:'Cormorant Garamond',serif; font-size:1.1rem; font-weight:300; color:white; }
+  .logo span { color:#e85a10; }
+  .header-tag { font-size:0.62rem; letter-spacing:0.15em; text-transform:uppercase; color:rgba(255,255,255,0.35); }
+
+  .hero { background:linear-gradient(160deg,#0f2035,#1a3a5c); padding:44px 24px 40px; text-align:center; }
+  .hero-label { font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; color:#e85a10; margin-bottom:10px; display:block; }
+  .hero-titre { font-family:'Cormorant Garamond',serif; font-size:2.3rem; font-weight:300; color:white; margin-bottom:8px; }
+  .hero-titre em { color:#f0b830; font-style:italic; }
+  .hero-lieu { font-size:0.85rem; color:rgba(255,255,255,0.55); margin-bottom:18px; }
+  .hero-chips { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+  .hero-chip { padding:6px 14px; border-radius:20px; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); font-size:0.72rem; color:rgba(255,255,255,0.7); }
+
+  .conteneur { max-width:700px; margin:0 auto; padding:32px 24px 60px; }
+
+  .bloc { background:white; border-radius:14px; padding:22px 24px; margin-bottom:16px; border-left:3px solid #e85a10; border-top-left-radius:0; border-bottom-left-radius:0; }
+  .bloc-titre { font-family:'Cormorant Garamond',serif; font-size:1.15rem; color:#0f2035; margin-bottom:10px; }
+  .bloc-titre em { color:#e85a10; font-style:italic; }
+  .bloc-texte { font-size:0.86rem; color:#3a5a7a; line-height:1.7; }
+
+  .duo { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media(max-width:560px){ .duo { grid-template-columns:1fr; } }
+
+  .mots-section { margin-bottom:16px; }
+  .mots-titre { font-size:0.62rem; letter-spacing:0.15em; text-transform:uppercase; color:#3a5a7a; margin-bottom:10px; }
+  .mots-wrap { display:flex; flex-wrap:wrap; gap:8px; }
+  .mot-chip { padding:6px 14px; background:#0f2035; color:white; border-radius:20px; font-size:0.76rem; }
+  .mot-chip.amour { background:#e85a10; }
+
+  .passions-wrap { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .passion-tag { padding:7px 14px; border-radius:20px; border:1.5px solid rgba(15,32,53,0.15); background:white; font-size:0.78rem; color:#3a5a7a; }
+
+  .portrait-physique { font-size:0.78rem; color:rgba(255,255,255,0.4); font-style:italic; margin-top:6px; }
+
+  .audio-section { background:#0f2035; border-radius:16px; padding:26px 24px; margin-top:24px; text-align:center; }
+  .audio-titre { font-family:'Cormorant Garamond',serif; font-size:1.3rem; font-weight:300; color:white; margin-bottom:6px; }
+  .audio-titre em { color:#f0b830; font-style:italic; }
+  .audio-sous { font-size:0.78rem; color:rgba(255,255,255,0.45); margin-bottom:20px; line-height:1.6; }
+  .audio-placeholder { background:rgba(255,255,255,0.06); border:1px dashed rgba(255,255,255,0.2); border-radius:12px; padding:20px; font-size:0.78rem; color:rgba(255,255,255,0.4); }
+  audio { width:100%; margin-top:6px; }
+
+  .cta-wrap { text-align:center; margin-top:28px; }
+  .btn-contact { display:inline-block; padding:13px 30px; border-radius:10px; background:#25D366; color:white; font-family:'Bai Jamjuree',sans-serif; font-size:0.82rem; letter-spacing:0.06em; text-decoration:none; transition:all 0.2s; }
+  .btn-contact:hover { background:#1ea952; }
+
+  footer { text-align:center; padding:30px 24px; font-size:0.66rem; color:#3a5a7a; line-height:1.8; }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="header-inner">
+      <div class="logo">Les <span>Cœurs</span> Solitaires</div>
+      <div class="header-tag">Audios des Cœurs à Prendre</div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <span class="hero-label">Portrait membre</span>
+    <div class="hero-titre">Joël, <em>62 ans</em></div>
+    <div class="hero-lieu">La Forêt-Fouesnant · Finistère sud</div>
+    <div class="hero-chips">
+      <div class="hero-chip">Non fumeur</div>
+      <div class="hero-chip">Mobile en Bretagne</div>
+      <div class="hero-chip">Cherche une femme, 50 à 65 ans</div>
+    </div>
+    <div class="portrait-physique">1,83 m · cheveux poivre et sel · yeux bleus</div>
+  </div>
+
+  <div class="conteneur">
+
+    <div class="bloc">
+      <div class="bloc-titre">Qui je <em>suis</em></div>
+      <div class="bloc-texte">Un homme célibataire, père de deux enfants aujourd'hui adultes, divorcé depuis vingt ans. Depuis, quelques belles histoires se sont écrites sans jamais devenir une vie partagée au long cours.</div>
+    </div>
+
+    <div class="bloc">
+      <div class="bloc-titre">Ce que je <em>cherche</em></div>
+      <div class="bloc-texte">Une relation fondée sur la confiance et le partage. Des voyages, du temps entre amis et en famille, du sport, de la randonnée, de la nature et du cocooning. Et tous les bons moments encore à découvrir.</div>
+    </div>
+
+    <div class="duo">
+      <div class="bloc">
+        <div class="bloc-titre">Ce que j'<em>apporte</em></div>
+        <div class="bloc-texte">Une certaine sécurité, du dynamisme, de l'ouverture d'esprit, de la curiosité et de l'écoute.</div>
+      </div>
+      <div class="bloc">
+        <div class="bloc-titre">Mon petit <em>truc</em></div>
+        <div class="bloc-texte">Plutôt calme et posé, à ce qu'on m'en dit souvent.</div>
+      </div>
+    </div>
+
+    <div class="bloc">
+      <div class="bloc-titre">Mon <em>quotidien</em></div>
+      <div class="bloc-texte">En préparation de sa retraite, Joël vient d'emménager dans une nouvelle maison en Finistère sud. Ses journées se structurent autour des travaux de la maison et d'un compagnon à quatre pattes récemment adopté. Il pratique régulièrement le golf, la natation, la randonnée et le padel.</div>
+    </div>
+
+    <div class="mots-section">
+      <div class="mots-titre">Trois mots sur lui</div>
+      <div class="mots-wrap">
+        <span class="mot-chip">Bienveillant</span>
+        <span class="mot-chip">Curieux</span>
+        <span class="mot-chip">Sociable</span>
+      </div>
+    </div>
+
+    <div class="mots-section">
+      <div class="mots-titre">Trois mots sur l'amour</div>
+      <div class="mots-wrap">
+        <span class="mot-chip amour">Tendresse</span>
+        <span class="mot-chip amour">Admiration</span>
+        <span class="mot-chip amour">Complicité</span>
+      </div>
+    </div>
+
+    <div class="bloc">
+      <div class="bloc-titre">Passions & <em>loisirs</em></div>
+      <div class="passions-wrap">
+        <span class="passion-tag">⛵ Mer & voile</span>
+        <span class="passion-tag">🥾 Randonnée</span>
+        <span class="passion-tag">✈️ Voyage</span>
+        <span class="passion-tag">🌿 Bien-être & nature</span>
+        <span class="passion-tag">🌊 Surf & sports nautiques</span>
+      </div>
+      <div class="bloc-texte">Vivre près de la mer est pour lui indispensable. Il a déjà possédé un bateau pour naviguer et profiter de belles balades en famille ou de parties de pêche, et prévoit l'acquisition d'un bateau à moteur.</div>
+    </div>
+
+    <div class="audio-section">
+      <div class="audio-titre">Écoutez la <em>voix</em> de Joël</div>
+      <div class="audio-sous">Prenez le temps de l'écouter, avant de faire connaissance.</div>
+      <audio controls>
+        <source src="https://res.cloudinary.com/ds50h8d1z/video/upload/v1783091121/WhatsApp_Audio_2026-07-03_at_13.02.35_gabul7.mp3" type="audio/mpeg">
+        Votre navigateur ne supporte pas la lecture audio.
+      </audio>
+    </div>
+
+    <div class="cta-wrap">
+      <a href="https://wa.me/33633054456?text=Je%20demande%20une%20mise%20en%20relation%20(service%20payant)%20aupr%C3%A8s%20de%20Lili%20Karantez%20concernant%20le%20profil%20de%20Jo%C3%ABl." target="_blank" class="btn-contact">Je demande une mise en relation (service payant) auprès de Lili Karantez</a>
+    </div>
+
+  </div>
+
+  <footer>
+    Lili Karantez® · Les Cœurs Solitaires · SIRET 40149331700069<br>
+    Vos données nous sont confiées. Elles ne seront jamais vendues, jamais partagées.<br>
+    ©2026 Lili Karantez — Toute reproduction interdite, même partielle.
+  </footer>
+
+</body>
+</html>
